@@ -10,3 +10,7 @@ class Client:
 
     def est_eligible(self) -> bool:
         return self.est_majeur() and not self.a_impaye
+
+
+    def __str__(self) -> str:
+        return f"{self.prenom} {self.nom} ({self.age} ans)"
