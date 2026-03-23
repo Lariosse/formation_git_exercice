@@ -1,2 +1,3 @@
 # formation_git_exercice
-Hello world
+# Projet Gestion Assurance
+Application de gestion de contrats d'assurance
